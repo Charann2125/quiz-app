@@ -1,0 +1,4682 @@
+[
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 1",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "title": "TCP is ____ protocol.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Connectionless"
+          },
+          {
+            "id": 2,
+            "value": "Connection-oriented"
+          },
+          {
+            "id": 3,
+            "value": "Broadcast"
+          },
+          {
+            "id": 4,
+            "value": "Multicast"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 2",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 3",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "title": "TCP is ____ protocol.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Connectionless"
+          },
+          {
+            "id": 2,
+            "value": "Connection-oriented"
+          },
+          {
+            "id": 3,
+            "value": "Broadcast"
+          },
+          {
+            "id": 4,
+            "value": "Multicast"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 4",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 5",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 6",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 11,
+        "title": "TCP is ____ protocol.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Connectionless"
+          },
+          {
+            "id": 2,
+            "value": "Connection-oriented"
+          },
+          {
+            "id": 3,
+            "value": "Broadcast"
+          },
+          {
+            "id": 4,
+            "value": "Multicast"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 7",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 8",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 11,
+        "title": "TCP is ____ protocol.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Connectionless"
+          },
+          {
+            "id": 2,
+            "value": "Connection-oriented"
+          },
+          {
+            "id": 3,
+            "value": "Broadcast"
+          },
+          {
+            "id": 4,
+            "value": "Multicast"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 9",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which is a frontend framework?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Laravel"
+          },
+          {
+            "id": 2,
+            "value": "React"
+          },
+          {
+            "id": 3,
+            "value": "Django"
+          },
+          {
+            "id": 4,
+            "value": "Flask"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 10,
+        "title": "Binary Search time complexity?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 16,
+        "title": "Which company developed Java?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Microsoft"
+          },
+          {
+            "id": 2,
+            "value": "Google"
+          },
+          {
+            "id": 3,
+            "value": "Sun Microsystems"
+          },
+          {
+            "id": 4,
+            "value": "Apple"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "title": "Which data structure uses FIFO?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Stack"
+          },
+          {
+            "id": 2,
+            "value": "Queue"
+          },
+          {
+            "id": 3,
+            "value": "Array"
+          },
+          {
+            "id": 4,
+            "value": "Graph"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "user_id": "cs_admin",
+    "title": "Computer Science Quiz 10",
+    "description": "Topics: OS, DBMS, Networks, Programming, DS, Algorithms.",
+    "type": "MCQ",
+    "questions": [
+      {
+        "id": 1,
+        "title": "Which data type is immutable in Python?",
+        "options": [
+          {
+            "id": 1,
+            "value": "List"
+          },
+          {
+            "id": 2,
+            "value": "Dictionary"
+          },
+          {
+            "id": 3,
+            "value": "Tuple"
+          },
+          {
+            "id": 4,
+            "value": "Set"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 2,
+        "title": "Which is used for version control?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Git"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "SSH"
+          },
+          {
+            "id": 4,
+            "value": "Telnet"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "title": "OOP stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Object-Oriented Programming"
+          },
+          {
+            "id": 2,
+            "value": "Objective Operating Programming"
+          },
+          {
+            "id": 3,
+            "value": "Object-Oriented Process"
+          },
+          {
+            "id": 4,
+            "value": "Only-Oriented Programming"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "title": "Which of these is not a programming language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "HTML"
+          },
+          {
+            "id": 3,
+            "value": "Java"
+          },
+          {
+            "id": 4,
+            "value": "C++"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 5,
+        "title": "DNS stands for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Domain Name System"
+          },
+          {
+            "id": 2,
+            "value": "Digital Network Service"
+          },
+          {
+            "id": 3,
+            "value": "Data Network Source"
+          },
+          {
+            "id": 4,
+            "value": "Domain Network Setup"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "title": "Which one is a compiled language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Python"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "HTML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 7,
+        "title": "Which one is not a logic gate?",
+        "options": [
+          {
+            "id": 1,
+            "value": "AND"
+          },
+          {
+            "id": 2,
+            "value": "OR"
+          },
+          {
+            "id": 3,
+            "value": "XOR"
+          },
+          {
+            "id": 4,
+            "value": "SUM"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 8,
+        "title": "Big-O of bubble sort worst-case?",
+        "options": [
+          {
+            "id": 1,
+            "value": "O(n)"
+          },
+          {
+            "id": 2,
+            "value": "O(log n)"
+          },
+          {
+            "id": 3,
+            "value": "O(n log n)"
+          },
+          {
+            "id": 4,
+            "value": "O(n^2)"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 9,
+        "title": "Which loop checks condition before execution?",
+        "options": [
+          {
+            "id": 1,
+            "value": "while"
+          },
+          {
+            "id": 2,
+            "value": "do-while"
+          },
+          {
+            "id": 3,
+            "value": "for"
+          },
+          {
+            "id": 4,
+            "value": "foreach"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "title": "Which one is a backend language?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "Java"
+          },
+          {
+            "id": 3,
+            "value": "HTML"
+          },
+          {
+            "id": 4,
+            "value": "XML"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 11,
+        "title": "What does CPU stand for?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Central Processing Unit"
+          },
+          {
+            "id": 2,
+            "value": "Control Processing Unit"
+          },
+          {
+            "id": 3,
+            "value": "Computer Personal Unit"
+          },
+          {
+            "id": 4,
+            "value": "Core Processing Unit"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "title": "Which protocol encrypts web traffic?",
+        "options": [
+          {
+            "id": 1,
+            "value": "HTTP"
+          },
+          {
+            "id": 2,
+            "value": "FTP"
+          },
+          {
+            "id": 3,
+            "value": "HTTPS"
+          },
+          {
+            "id": 4,
+            "value": "SMTP"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "title": "Which language is used for web apps?",
+        "options": [
+          {
+            "id": 1,
+            "value": "PHP"
+          },
+          {
+            "id": 2,
+            "value": "Python"
+          },
+          {
+            "id": 3,
+            "value": "JavaScript"
+          },
+          {
+            "id": 4,
+            "value": "All of the above"
+          }
+        ],
+        "answer": 4
+      },
+      {
+        "id": 14,
+        "title": "Which command lists files in UNIX?",
+        "options": [
+          {
+            "id": 1,
+            "value": "ls"
+          },
+          {
+            "id": 2,
+            "value": "cd"
+          },
+          {
+            "id": 3,
+            "value": "pwd"
+          },
+          {
+            "id": 4,
+            "value": "mkdir"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 15,
+        "title": "Which is a NoSQL database?",
+        "options": [
+          {
+            "id": 1,
+            "value": "MySQL"
+          },
+          {
+            "id": 2,
+            "value": "MongoDB"
+          },
+          {
+            "id": 3,
+            "value": "PostgreSQL"
+          },
+          {
+            "id": 4,
+            "value": "SQLite"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "title": "Which is used for styling?",
+        "options": [
+          {
+            "id": 1,
+            "value": "CSS"
+          },
+          {
+            "id": 2,
+            "value": "JS"
+          },
+          {
+            "id": 3,
+            "value": "SQL"
+          },
+          {
+            "id": 4,
+            "value": "JSON"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "id": 17,
+        "title": "Which port does HTTP use?",
+        "options": [
+          {
+            "id": 1,
+            "value": "21"
+          },
+          {
+            "id": 2,
+            "value": "25"
+          },
+          {
+            "id": 3,
+            "value": "80"
+          },
+          {
+            "id": 4,
+            "value": "110"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 18,
+        "title": "RAM is ____ memory.",
+        "options": [
+          {
+            "id": 1,
+            "value": "Read Only"
+          },
+          {
+            "id": 2,
+            "value": "Non-volatile"
+          },
+          {
+            "id": 3,
+            "value": "Volatile"
+          },
+          {
+            "id": 4,
+            "value": "Permanent"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 19,
+        "title": "Which is not an operating system?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Windows"
+          },
+          {
+            "id": 2,
+            "value": "Linux"
+          },
+          {
+            "id": 3,
+            "value": "Oracle"
+          },
+          {
+            "id": 4,
+            "value": "MacOS"
+          }
+        ],
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "title": "HTML is used to?",
+        "options": [
+          {
+            "id": 1,
+            "value": "Style pages"
+          },
+          {
+            "id": 2,
+            "value": "Structure web content"
+          },
+          {
+            "id": 3,
+            "value": "Interact with backend"
+          },
+          {
+            "id": 4,
+            "value": "Manage servers"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  }
+]
